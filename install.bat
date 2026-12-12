@@ -155,7 +155,9 @@ if exist "%SRC%userContent.css" copy /Y "%SRC%userContent.css" "%CHROME%\userCon
 echo     Copied userChrome.css, userContent.css
 
 call :set_pref "%P%" "toolkit.legacyUserProfileCustomizations.stylesheets" "true"
-call :set_pref "%P%" "browser.toolbars.bookmarks.visibility" "'always'"
+call :set_pref "%P%" "browser.toolbars.bookmarks.visibility" "'never'"
+call :set_pref "%P%" "sidebar.verticalTabs" "false"
+call :set_pref "%P%" "sidebar.revamp" "false"
 echo     user.js prefs set
 exit /b 0
 

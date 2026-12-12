@@ -97,7 +97,9 @@ do_install() {
   [ -f "$SRC/userContent.css" ] && cp -f "$SRC/userContent.css" "$chrome/userContent.css"
   echo "    Copied userChrome.css, userContent.css"
   set_pref "$p" "toolkit.legacyUserProfileCustomizations.stylesheets" "true"
-  set_pref "$p" "browser.toolbars.bookmarks.visibility" '"always"'
+  set_pref "$p" "browser.toolbars.bookmarks.visibility" '"never"'
+  set_pref "$p" "sidebar.verticalTabs" "false"
+  set_pref "$p" "sidebar.revamp" "false"
   echo "    user.js prefs set"
   echo
 }
