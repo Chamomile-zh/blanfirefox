@@ -156,8 +156,8 @@ echo     Copied userChrome.css, userContent.css
 
 call :set_pref "%P%" "toolkit.legacyUserProfileCustomizations.stylesheets" "true"
 call :set_pref "%P%" "browser.toolbars.bookmarks.visibility" "'never'"
-call :set_pref "%P%" "sidebar.verticalTabs" "false"
-call :set_pref "%P%" "sidebar.revamp" "false"
+call :set_pref "%P%" "sidebar.revamp" "true"
+call :set_pref "%P%" "sidebar.verticalTabs" "true"
 echo     user.js prefs set
 exit /b 0
 

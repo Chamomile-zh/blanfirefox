@@ -98,8 +98,8 @@ do_install() {
   echo "    Copied userChrome.css, userContent.css"
   set_pref "$p" "toolkit.legacyUserProfileCustomizations.stylesheets" "true"
   set_pref "$p" "browser.toolbars.bookmarks.visibility" '"never"'
-  set_pref "$p" "sidebar.verticalTabs" "false"
-  set_pref "$p" "sidebar.revamp" "false"
+  set_pref "$p" "sidebar.revamp" "true"
+  set_pref "$p" "sidebar.verticalTabs" "true"
   echo "    user.js prefs set"
   echo
 }
